@@ -70,5 +70,5 @@ a:hover {
 }
 
 a:hover::before {
-    left: 100%;
+    right: 100%;
 }
